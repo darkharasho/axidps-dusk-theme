@@ -1,0 +1,12 @@
+{
+  "id": "darkharasho.dusk-theme",
+  "name": "Dusk theme",
+  "version": "1.0.0",
+  "author": "darkharasho",
+  "api": 2,
+  "summary": "Violet with a coral glow",
+  "windows": [],
+  "themes": [
+    "themes/dusk.json"
+  ]
+}

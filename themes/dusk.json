@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "id": "dusk",
+  "label": "Dusk",
+  "colours": {
+    "bg": "#16111d",
+    "bar": "#16111d",
+    "raise": "#201929",
+    "raise-hi": "#2a2135",
+    "btn": "#261e30",
+    "btn-hi": "#33293f",
+    "line": "#2d2438",
+    "line-hi": "#41354f",
+    "text": "#f1e9f0",
+    "title": "#ffe9dc",
+    "dim": "#a798ad",
+    "faint": "#7a6c82",
+    "accent": "#ff8a5c",
+    "accent-hi": "#ffb38f",
+    "accent-line": "#6a3424",
+    "accent-soft": "rgba(255,138,92,0.14)",
+    "good": "#a6d68a",
+    "bad": "#ff6f8e",
+    "tip": "#0c0910"
+  },
+  "font": "Lato",
+  "size": 12.5,
+  "corners": 12,
+  "controlCorners": 6,
+  "border": 1,
+  "rowHeight": 21,
+  "titleHeight": 32,
+  "titleBar": "flat",
+  "rows": "fill",
+  "bars": "glass",
+  "effects": {
+    "windowLight": "#b0608a",
+    "edgeGlow": [
+      "#ff5c8a",
+      "#ff8a5c",
+      "#ffc46b"
+    ]
+  },
+  "meName": "accent-hi",
+  "look": {
+    "opacity": 0.9,
+    "blur": 2
+  }
+}
